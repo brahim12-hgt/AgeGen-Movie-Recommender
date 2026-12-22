@@ -133,8 +133,8 @@ Les images sont traitées en mémoire pour l'inférence et **ne sont pas stocké
 
 ## 👤 Auteur
 
-**[Prénom NOM]** — Licence d'Excellence en IA, Université Hassan II de Casablanca
-📧 [email] · 🔗 [LinkedIn / GitHub]
+**Brahim Cjbab** — Licence d'Excellence en IA, Université Hassan II de Casablanca
+
 
 ## 📄 Licence
 
